@@ -2920,7 +2920,7 @@
                     <h1 class="text-2xl sm:text-3xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-amber-50 via-amber-200 to-orange-300 drop-shadow-[0_4px_20px_rgba(251,191,36,0.3)]">
                         極限戰線
                     </h1>
-                    <span id="lobby-ver-badge" class="text-[10px] mono-num font-extrabold px-2 py-0.5 rounded-full bg-white/10 border border-amber-300/35 text-amber-200">V9.6</span>
+                    <span id="lobby-ver-badge" class="text-[10px] mono-num font-extrabold px-2 py-0.5 rounded-full bg-white/10 border border-amber-300/35 text-amber-200">V9.7</span>
                     <button id="lobby-diff-pill" type="button" title="目前等級對應的戰場難度分級（點擊查看詳情）" class="text-[10px] mono-num font-black px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 hover:brightness-125 transition-all cursor-pointer">🟢 標準作戰</button>
                     <button id="btn-lobby-festival-pill" type="button" title="點擊切換節日限定裝飾（自動依日期 / 聖誕節 / 農曆新年 / 關閉）" class="text-[10px] font-black px-2.5 py-0.5 rounded-full bg-rose-500/25 border border-rose-300/65 text-rose-100 hover:brightness-125 transition-all cursor-pointer shadow-[0_0_12px_rgba(244,63,94,0.32)]">🎄 聖誕慶典</button>
                 </div>
@@ -3948,8 +3948,8 @@
                         <div class="text-[10px] font-extrabold tracking-widest text-emerald-300 uppercase px-1 mb-2">賞金頻道</div>
                         <button type="button" data-mission-tab="checkin" class="mission-tab-btn w-full text-left px-4 py-3 rounded-2xl bg-emerald-400/20 border border-emerald-300/60 text-emerald-200 text-xs font-black cursor-pointer transition-all">📅 七日簽到 (最高+220💎)</button>
                         <button type="button" data-mission-tab="daily" class="mission-tab-btn w-full text-left px-4 py-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 text-xs font-bold cursor-pointer transition-all">📋 每日任務 (最高+255💎)</button>
-                        <button type="button" data-mission-tab="achievements" class="mission-tab-btn w-full text-left px-4 py-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 text-xs font-bold cursor-pointer transition-all">🏆 生涯成就 (22項・送稱號)</button>
-                        <button type="button" data-mission-tab="titles" class="mission-tab-btn w-full text-left px-4 py-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 text-xs font-bold cursor-pointer transition-all">🏷️ 專屬稱號 (<span id="tab-title-count">1/23</span>)</button>
+                        <button type="button" data-mission-tab="achievements" class="mission-tab-btn w-full text-left px-4 py-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 text-xs font-bold cursor-pointer transition-all">🏆 生涯成就 (24項・送稱號)</button>
+                        <button type="button" data-mission-tab="titles" class="mission-tab-btn w-full text-left px-4 py-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 text-xs font-bold cursor-pointer transition-all">🏷️ 專屬稱號 (<span id="tab-title-count">1/25</span>)</button>
                     </div>
                     <div id="missions-sidebar-tip" class="p-3.5 rounded-2xl bg-cyan-500/10 border border-cyan-400/30 text-[11px] text-cyan-100 leading-relaxed space-y-1">
                         <div class="font-black text-cyan-300 mb-1">💎 實戰獲取寶石</div>
@@ -5307,7 +5307,9 @@
             { id: 'a_dmg500k',   icon: '💥', title: '重火摧毀者',   desc: '【長期挑戰】生涯累計造成總傷害 500,000',     statKey: 'totalDamage',      target: 500000,  reward: 350,  titleId: 't_destroyer',    tierLabel: '長期' },
             { id: 'a_dmg2m',     icon: '☄️', title: '滅世砲火神',   desc: '【終極長期】生涯累計造成總傷害 2,000,000',   statKey: 'totalDamage',      target: 2000000, reward: 850,  titleId: 't_cataclysm',    tierLabel: '神話' },
             // --- Tactical Gameplay & Modes ---
-            { id: 'a_supply40',  icon: '🛸', title: '制空霸主',     desc: '【長期挑戰】開啟空投箱或擊落無人機累計 40 次', statKey: 'airdropDrone',   target: 40,      reward: 300,  titleId: 't_skymaster',    tierLabel: '長期' },
+            { id: 'a_supply40',   icon: '🛸', title: '制空霸主',     desc: '【長期挑戰】開啟空投箱或擊落無人機累計 40 次', statKey: 'airdropDrone',      target: 40,      reward: 300,  titleId: 't_skymaster',    tierLabel: '長期' },
+            { id: 'a_airdrop300', icon: '📦', title: '拾取300次空投', desc: '【終極長期】生涯累計拾取空投補給箱 300 次',   statKey: 'airdropsCollected', target: 300,     reward: 950,  titleId: 't_airdrop300',   tierLabel: '神話' },
+            { id: 'a_login100',   icon: '🗓️', title: '累積登入100天', desc: '【終極長期】累積登入遊戲達 100 天（每日自動累計）', statKey: 'loginDays',     target: 100,     reward: 1200, titleId: 't_login100',     tierLabel: '神話' },
             { id: 'a_express10', icon: '🚄', title: '天際快線王',   desc: '生涯累計搭乘長距離特快滑索 10 次',           statKey: 'expressRides',     target: 10,      reward: 90,   titleId: 't_skyline',      tierLabel: '入門' },
             { id: 'a_extract8',  icon: '🚁', title: '暗區奪核王',   desc: '暗區奪核撤離累計成功帶出 8 顆星核',          statKey: 'extractedCores',   target: 8,       reward: 150,  titleId: 't_extractor',    tierLabel: '進階' },
             { id: 'a_extract40', icon: '💎', title: '星核大盜傳奇', desc: '【長期挑戰】暗區奪核累計成功帶出 40 顆星核', statKey: 'extractedCores',   target: 40,      reward: 550,  titleId: 't_phantomthief', tierLabel: '傳說' },
@@ -5341,7 +5343,9 @@
             { id: 't_inferno80',    icon: '🔥', name: '煉獄征服者',   rarity: '傳說', achId: 'a_lvl80',     pillCls: 'from-orange-950/95 via-rose-700/90 to-purple-950/95 border-orange-300 text-orange-100 shadow-[0_0_30px_rgba(249,115,22,0.62)]', rarityCls: 'bg-orange-500/40 text-orange-100' },
             { id: 't_undefeated',   icon: '👑', name: '不敗傳奇統帥', rarity: '神話', achId: 'a_wins60',    pillCls: 'from-amber-600/90 via-yellow-500/85 to-rose-600/90 border-yellow-200 text-slate-950 shadow-[0_0_32px_rgba(250,204,21,0.72)]', rarityCls: 'bg-slate-950/25 text-slate-950' },
             { id: 't_cataclysm',    icon: '☄️', name: '滅世砲火神',   rarity: '神話', achId: 'a_dmg2m',     pillCls: 'from-rose-600/90 via-orange-500/85 to-amber-400/90 border-amber-200 text-slate-950 shadow-[0_0_32px_rgba(251,146,60,0.72)]', rarityCls: 'bg-slate-950/25 text-slate-950' },
-            { id: 't_eternalgod',   icon: '🌌', name: '永恆極限戰神', rarity: '神話', achId: 'a_lvl100',    pillCls: 'from-cyan-400/90 via-fuchsia-500/90 to-amber-300/90 border-white text-slate-950 shadow-[0_0_36px_rgba(232,121,249,0.78)]', rarityCls: 'bg-slate-950/25 text-slate-950' }
+            { id: 't_eternalgod',   icon: '🌌', name: '永恆極限戰神', rarity: '神話', achId: 'a_lvl100',    pillCls: 'from-cyan-400/90 via-fuchsia-500/90 to-amber-300/90 border-white text-slate-950 shadow-[0_0_36px_rgba(232,121,249,0.78)]', rarityCls: 'bg-slate-950/25 text-slate-950' },
+            { id: 't_airdrop300',   icon: '📦', name: '天降補給帝王', rarity: '神話', achId: 'a_airdrop300',pillCls: 'from-amber-400/90 via-yellow-400/85 to-cyan-400/90 border-yellow-200 text-slate-950 shadow-[0_0_34px_rgba(250,204,21,0.75)]', rarityCls: 'bg-slate-950/25 text-slate-950' },
+            { id: 't_login100',     icon: '🗓️', name: '百日榮耀老兵', rarity: '神話', achId: 'a_login100',  pillCls: 'from-emerald-400/90 via-cyan-400/90 to-amber-300/90 border-white text-slate-950 shadow-[0_0_34px_rgba(52,211,153,0.75)]', rarityCls: 'bg-slate-950/25 text-slate-950' }
         ];
 
         function getTodayDateKey() {
@@ -5782,10 +5786,11 @@
             // Daily Check-In, Daily Missions & Career Achievements Persistence
             checkInLastDate: '',
             checkInStreak: 0,
+            loginLastDate: '',
             dailyDate: getTodayDateKey(),
             dailyProgress: { kills: 0, headshots: 0, eliteKills: 0, airdropDrone: 0, expressRides: 0 },
             dailyClaimed: [],
-            careerStats: { kills: 0, headshots: 0, expressRides: 0, extractedCores: 0, bossKills: 0, eliteKills: 0, airdropDrone: 0, totalDamage: 0, maxHeadshotStreak: 0, activeSkillCasts: 0 },
+            careerStats: { kills: 0, headshots: 0, expressRides: 0, extractedCores: 0, bossKills: 0, eliteKills: 0, airdropDrone: 0, airdropsCollected: 0, loginDays: 0, totalDamage: 0, maxHeadshotStreak: 0, activeSkillCasts: 0 },
             claimedAchievements: [],
             equippedTitle: 't_rookie',
             activeMissionTab: 'checkin',
@@ -15741,9 +15746,9 @@
                     [-148, 0, -34, Math.PI / 2], [-148, 0, 34, Math.PI / 2],
                     [-224, 0.85, 8, Math.PI], [0, 0, 152, Math.PI],
                     [-86, 0, 146, 0], [86, 0, 146, 0],
-                    // Indoor 2F Tactical Supply Cabinets inside South 3-Story Houses!
-                    [-64, 5.2, 140, 0], [64, 5.2, 144, Math.PI],
-                    [-28, 5.2, 216, Math.PI], [28, 5.2, 212, 0]
+                    // Indoor 2F Tactical Supply Cabinets inside South 3-Story Houses (y = 7.4m)!
+                    [-64, 7.4, 140, 0], [64, 7.4, 144, Math.PI],
+                    [-28, 7.4, 216, Math.PI], [28, 7.4, 212, 0]
                 ].forEach(([x, y, z, rot]) => {
                     if (y > 0.5 || isAreaClear(x, z, 1.4)) createSupplyCabinet(x, y, z, rot);
                 });
@@ -16861,7 +16866,7 @@
             addDirectPointZipline(150, 7.45, 56, 195, 14.0, 74, '貨櫃高架滑索', 0x38bdf8, '#38bdf8');
         }
 
-        // --- ZONE 3 (SOUTH) & CROSS-MAP: LARGE MULTI-STORY ENTERABLE INTERACTIVE HOUSES (2F & 3F + DROP-OUT WINDOWS!) ---
+        // --- ZONE 3 (SOUTH) & CROSS-MAP: EXTRA-LARGE HIGH-CEILING INTERACTIVE HOUSES (24x21m, 7.4m/Floor > Jump Height!) ---
         function createEnterableBungalow(cx, cz, rotHalfTurn = false, styleIdx = 0, floorsCount = 2) {
             const palettes = [
                 { wall: 0xd6c7b2, roof: 0x9a3412, trim: 0x44403c, floor: 0x64748b },
@@ -16878,7 +16883,8 @@
             const stairMat = new THREE.MeshStandardMaterial({ color: 0xf59e0b, roughness: 0.55 });
 
             const numFloors = floorsCount >= 3 ? 3 : 2;
-            const w = 18.6, d = 16.0, flH = 5.2, wt = 0.8;
+            // Generous 24x21m footprint + 7.4m floor height (6.95m clear ceiling > 6.59m full jump peak!)
+            const w = 24.0, d = 21.0, flH = 7.4, wt = 0.8;
             const halfW = w * 0.5, halfD = d * 0.5;
             const dir = rotHalfTurn ? -1 : 1;
             const doorStyle = styleIdx % 2 === 0 ? 'wood' : 'steel';
@@ -16906,11 +16912,11 @@
                     const wx = axis === 'x' ? op.center : fixedCoord;
                     const wz = axis === 'x' ? fixedCoord : op.center;
                     if (op.type === 'door') {
-                        const dh = 3.95;
+                        const dh = 4.0;
                         const lintelH = flH - dh;
                         const lintel = new THREE.Mesh(
                             new THREE.BoxGeometry(axis === 'x' ? op.width + 0.06 : wt + 0.04, lintelH, axis === 'x' ? wt + 0.04 : op.width + 0.06),
-                            trimMat
+                            wallMat
                         );
                         lintel.position.set(wx, yBase + dh + lintelH * 0.5, wz);
                         worldGroup.add(lintel);
@@ -16918,7 +16924,7 @@
                         createInteractiveDoor(wx, yBase, wz, op.width, dh, axis === 'z', doorStyle);
                     } else {
                         const sillH = op.sillH || 1.45;
-                        const winH = op.winH || 2.45;
+                        const winH = op.winH || 2.6;
                         const sill = new THREE.Mesh(
                             new THREE.BoxGeometry(axis === 'x' ? op.width : wt, sillH, axis === 'x' ? wt : op.width),
                             wallMat
@@ -16931,7 +16937,7 @@
                         const lintelH = Math.max(0.35, flH - topY);
                         const lintel = new THREE.Mesh(
                             new THREE.BoxGeometry(axis === 'x' ? op.width + 0.06 : wt + 0.04, lintelH, axis === 'x' ? wt + 0.04 : op.width + 0.06),
-                            trimMat
+                            wallMat
                         );
                         lintel.position.set(wx, yBase + topY + lintelH * 0.5, wz);
                         worldGroup.add(lintel);
@@ -16954,49 +16960,46 @@
                 }
             }
 
-            // Helper: Build a Floor Slab with a Clean Indoor Stairwell Opening (West or East side)
+            // Helper: Build a Wide-Open Floor Slab with a Tucked Side Stairwell Opening (Leaves ~18.4x19.4m Open Combat Hall!)
             function buildSlottedFloorSlab(yTop, stairOnWest, matUse) {
                 const slabThick = 0.45;
                 const yMid = yTop - slabThick * 0.5;
                 const yMin = yTop - slabThick;
+                const mainW = w - 5.2; // 18.8m wide main hall deck
                 if (stairOnWest) {
-                    // Main East/Center deck (x: cx - 4.75 .. cx + 8.9)
-                    const mainW = 13.65;
                     const mainDeck = new THREE.Mesh(new THREE.BoxGeometry(mainW, slabThick, d - 0.4), matUse);
-                    mainDeck.position.set(cx + 2.075, yMid, cz);
+                    mainDeck.position.set(cx + 2.4, yMid, cz);
                     worldGroup.add(mainDeck);
                     addColliderBox(mainDeck, yMin, yTop, 'platform', '#64748b');
 
-                    // North-West stair landing deck at top of 1F->2F or 3F->Roof stair
-                    const landD = 4.2;
-                    const landDeck = new THREE.Mesh(new THREE.BoxGeometry(4.2, slabThick, landD), matUse);
-                    landDeck.position.set(cx - 6.8, yMid, cz - dir * (halfD - landD * 0.5 - 0.2));
+                    // Spacious NW stair landing deck at top of 1F->2F or 3F->Roof stair
+                    const landD = 5.4;
+                    const landDeck = new THREE.Mesh(new THREE.BoxGeometry(4.8, slabThick, landD), matUse);
+                    landDeck.position.set(cx - 9.2, yMid, cz - dir * (halfD - landD * 0.5 - 0.2));
                     worldGroup.add(landDeck);
                     addColliderBox(landDeck, yMin, yTop, 'platform', '#64748b');
 
                     // Low safety half-rail along inner stairwell edge
-                    const sRail = new THREE.Mesh(new THREE.BoxGeometry(0.32, 1.15, 7.6), trimMat);
-                    sRail.position.set(cx - 4.7, yTop + 0.575, cz + dir * 1.4);
+                    const sRail = new THREE.Mesh(new THREE.BoxGeometry(0.32, 1.15, 10.6), trimMat);
+                    sRail.position.set(cx - 7.0, yTop + 0.575, cz + dir * 2.0);
                     worldGroup.add(sRail);
                     addColliderBox(sRail, yTop, yTop + 1.15, 'cover', '#64748b');
                 } else {
-                    // Main West/Center deck (x: cx - 8.9 .. cx + 4.75)
-                    const mainW = 13.65;
                     const mainDeck = new THREE.Mesh(new THREE.BoxGeometry(mainW, slabThick, d - 0.4), matUse);
-                    mainDeck.position.set(cx - 2.075, yMid, cz);
+                    mainDeck.position.set(cx - 2.4, yMid, cz);
                     worldGroup.add(mainDeck);
                     addColliderBox(mainDeck, yMin, yTop, 'platform', '#64748b');
 
-                    // South-East stair landing deck at top of 2F->3F/Roof stair
-                    const landD = 4.2;
-                    const landDeck = new THREE.Mesh(new THREE.BoxGeometry(4.2, slabThick, landD), matUse);
-                    landDeck.position.set(cx + 6.8, yMid, cz + dir * (halfD - landD * 0.5 - 0.2));
+                    // Spacious SE stair landing deck at top of 2F->3F/Roof stair
+                    const landD = 5.4;
+                    const landDeck = new THREE.Mesh(new THREE.BoxGeometry(4.8, slabThick, landD), matUse);
+                    landDeck.position.set(cx + 9.2, yMid, cz + dir * (halfD - landD * 0.5 - 0.2));
                     worldGroup.add(landDeck);
                     addColliderBox(landDeck, yMin, yTop, 'platform', '#64748b');
 
                     // Low safety half-rail along inner stairwell edge
-                    const sRail = new THREE.Mesh(new THREE.BoxGeometry(0.32, 1.15, 7.6), trimMat);
-                    sRail.position.set(cx + 4.7, yTop + 0.575, cz - dir * 1.4);
+                    const sRail = new THREE.Mesh(new THREE.BoxGeometry(0.32, 1.15, 10.6), trimMat);
+                    sRail.position.set(cx + 7.0, yTop + 0.575, cz - dir * 2.0);
                     worldGroup.add(sRail);
                     addColliderBox(sRail, yTop, yTop + 1.15, 'cover', '#64748b');
                 }
@@ -17009,114 +17012,113 @@
             const xSpanMin = cx - halfW, xSpanMax = cx + halfW;
             const zSpanMin = cz - halfD + wt, zSpanMax = cz + halfD - wt;
 
-            // ===================== 1F (y = 0 .. 5.2) =====================
-            // Front: Interactive Main Door + 1F Vaultable Window
+            // ===================== 1F (y = 0 .. 7.4, Clear Height 6.95m!) =====================
             buildHouseWall('x', zFront, xSpanMin, xSpanMax, 0, [
-                { center: cx - 1.2, width: 4.0, type: 'door' },
-                { center: cx + 5.1, width: 4.0, type: 'window', sillH: 1.45, winH: 2.45 }
+                { center: cx - 1.6, width: 4.4, type: 'door' },
+                { center: cx + 6.4, width: 4.6, type: 'window', sillH: 1.45, winH: 2.6 }
             ]);
-            // Back: Interactive Rear Door + 1F Vaultable Window
             buildHouseWall('x', zBack, xSpanMin, xSpanMax, 0, [
-                { center: cx + 1.8, width: 3.8, type: 'door' },
-                { center: cx - 4.2, width: 3.8, type: 'window', sillH: 1.45, winH: 2.45 }
+                { center: cx + 2.2, width: 4.4, type: 'door' },
+                { center: cx - 5.4, width: 4.4, type: 'window', sillH: 1.45, winH: 2.6 }
             ]);
-            // East: Wide 1F Vaultable Window; West: Solid Stairwell Backing Wall
             buildHouseWall('z', xEast, zSpanMin, zSpanMax, 0, [
-                { center: cz, width: 4.8, type: 'window', sillH: 1.45, winH: 2.45 }
+                { center: cz, width: 5.0, type: 'window', sillH: 1.45, winH: 2.6 }
             ]);
             buildHouseWall('z', xWest, zSpanMin, zSpanMax, 0, []);
 
-            // 1F Interior Tactical Cover & Partition
-            const part1F = new THREE.Mesh(new THREE.BoxGeometry(0.65, flH - 0.5, 5.4), trimMat);
-            part1F.position.set(cx + 0.6, (flH - 0.5) * 0.5, cz - dir * 1.4);
-            worldGroup.add(part1F); addColliderBox(part1F, 0, flH - 0.5, 'building', '#64748b');
+            // Spacious 1F Interior: Only Low Off-Center Waist-High Tactical Cover (Huge Open Activity Area!)
+            const cover1FA = new THREE.Mesh(new THREE.BoxGeometry(3.8, 1.3, 1.4), trimMat);
+            cover1FA.position.set(cx + 5.2, 0.65, cz + dir * 2.4);
+            worldGroup.add(cover1FA); addColliderBox(cover1FA, 0, 1.3, 'cover', '#64748b');
 
-            const table1F = new THREE.Mesh(new THREE.BoxGeometry(3.6, 1.3, 1.5), trimMat);
-            table1F.position.set(cx + 4.4, 0.65, cz + dir * 1.6);
-            worldGroup.add(table1F); addColliderBox(table1F, 0, 1.3, 'cover', '#64748b');
+            const cover1FB = new THREE.Mesh(new THREE.BoxGeometry(1.4, 1.3, 3.8), trimMat);
+            cover1FB.position.set(cx - 1.2, 0.65, cz - dir * 3.0);
+            worldGroup.add(cover1FB); addColliderBox(cover1FB, 0, 1.3, 'cover', '#64748b');
 
-            // 1F -> 2F Wide Indoor West Staircase (climbs cleanly into open NW 2F stairwell!)
-            createClimbableRamp(cx - 6.75, cz + dir * 4.8, 0, cx - 6.75, cz - dir * 3.7, flH, 3.3, stairMat, '#eab308');
+            // 1F -> 2F Wide Smooth Indoor West Staircase (11.6m horizontal run for 7.4m rise!)
+            createClimbableRamp(cx - 9.2, cz + dir * 6.5, 0, cx - 9.2, cz - dir * 5.1, flH, 3.5, stairMat, '#eab308');
 
             // Decorative Front Entry Canopy (visual-only, never blocks 2F drop-out!)
-            const canopy = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.28, 1.7), roofMat);
-            canopy.position.set(cx - 1.2, 4.25, cz + dir * (halfD + 0.8));
+            const canopy = new THREE.Mesh(new THREE.BoxGeometry(6.2, 0.3, 1.7), roofMat);
+            canopy.position.set(cx - 1.6, 4.35, cz + dir * (halfD + 0.85));
             worldGroup.add(canopy);
 
             // Exterior Courtyard Low Wall Cover
-            const fence = new THREE.Mesh(new THREE.BoxGeometry(6.4, 1.35, 0.6), roofMat);
-            fence.position.set(cx - 5.2, 0.675, cz + dir * (halfD + 3.6));
+            const fence = new THREE.Mesh(new THREE.BoxGeometry(6.8, 1.35, 0.6), roofMat);
+            fence.position.set(cx - 6.2, 0.675, cz + dir * (halfD + 3.4));
             worldGroup.add(fence); addColliderBox(fence, 0, 1.35, 'cover', '#b45309');
 
-            // ===================== 2F (y = 5.2 .. 10.4) =====================
+            // ===================== 2F (y = 7.4 .. 14.8, Clear Height 6.95m!) =====================
             const y2 = flH;
             buildSlottedFloorSlab(y2, true, floorMat);
 
-            // Exterior Horizontal Floor Trim Belt (gives crisp multi-story architectural depth!)
-            const belt2F = new THREE.Mesh(new THREE.BoxGeometry(w + 0.45, 0.34, d + 0.45), trimMat);
-            belt2F.position.set(cx, y2 - 0.12, cz);
+            const belt2F = new THREE.Mesh(new THREE.BoxGeometry(w + 0.45, 0.38, d + 0.45), trimMat);
+            belt2F.position.set(cx, y2 - 0.14, cz);
             worldGroup.add(belt2F);
 
-            // 2F Walls with 3 Large Vaultable Drop-Out Windows (Front, Back & West Landing!)
+            // 2F Walls with 5 Large Vaultable Drop-Out Windows (2 Front, 2 Back, 1 West Landing!)
             buildHouseWall('x', zFront, xSpanMin, xSpanMax, y2, [
-                { center: cx, width: 4.8, type: 'window', sillH: 1.4, winH: 2.45 }
+                { center: cx - 4.2, width: 4.4, type: 'window', sillH: 1.4, winH: 2.6 },
+                { center: cx + 4.4, width: 4.4, type: 'window', sillH: 1.4, winH: 2.6 }
             ]);
             buildHouseWall('x', zBack, xSpanMin, xSpanMax, y2, [
-                { center: cx, width: 4.8, type: 'window', sillH: 1.4, winH: 2.45 }
+                { center: cx - 4.2, width: 4.4, type: 'window', sillH: 1.4, winH: 2.6 },
+                { center: cx + 4.4, width: 4.4, type: 'window', sillH: 1.4, winH: 2.6 }
             ]);
             buildHouseWall('z', xWest, zSpanMin, zSpanMax, y2, [
-                { center: cz - dir * 5.2, width: 3.4, type: 'window', sillH: 1.4, winH: 2.45 }
+                { center: cz - dir * 6.8, width: 3.8, type: 'window', sillH: 1.4, winH: 2.6 }
             ]);
             buildHouseWall('z', xEast, zSpanMin, zSpanMax, y2, []);
 
-            // 2F Interior Tactical Waist-High Desk Cover
-            const cover2F = new THREE.Mesh(new THREE.BoxGeometry(3.8, 1.3, 1.2), trimMat);
-            cover2F.position.set(cx - 0.4, y2 + 0.65, cz);
+            // Spacious 2F Interior Low Tactical Cover
+            const cover2F = new THREE.Mesh(new THREE.BoxGeometry(4.0, 1.3, 1.25), trimMat);
+            cover2F.position.set(cx - 0.6, y2 + 0.65, cz);
             worldGroup.add(cover2F); addColliderBox(cover2F, y2, y2 + 1.3, 'cover', '#64748b');
 
-            // 2F -> 3F / Roof Wide Indoor East Staircase
-            createClimbableRamp(cx + 6.75, cz - dir * 4.8, y2, cx + 6.75, cz + dir * 3.7, flH * 2, 3.3, stairMat, '#eab308');
+            // 2F -> 3F / Roof Wide Smooth Indoor East Staircase
+            createClimbableRamp(cx + 9.2, cz - dir * 6.5, y2, cx + 9.2, cz + dir * 5.1, flH * 2, 3.5, stairMat, '#eab308');
 
             const regFloors = [
-                { floor: 1, y: 0, anchors: [{ x: cx + 1.8, z: cz + dir * 3.2 }] },
+                { floor: 1, y: 0, anchors: [{ x: cx + 2.0, z: cz + dir * 3.5 }] },
                 { floor: 2, y: y2, anchors: [{ x: cx, z: cz }] }
             ];
 
-            // ===================== 3F (OPTIONAL: y = 10.4 .. 15.6) =====================
+            // ===================== 3F (OPTIONAL: y = 14.8 .. 22.2, Clear Height 6.95m!) =====================
             const y3 = flH * 2;
             if (numFloors >= 3) {
                 buildSlottedFloorSlab(y3, false, floorMat);
-                const belt3F = new THREE.Mesh(new THREE.BoxGeometry(w + 0.45, 0.34, d + 0.45), trimMat);
-                belt3F.position.set(cx, y3 - 0.12, cz);
+                const belt3F = new THREE.Mesh(new THREE.BoxGeometry(w + 0.45, 0.38, d + 0.45), trimMat);
+                belt3F.position.set(cx, y3 - 0.14, cz);
                 worldGroup.add(belt3F);
 
-                // 3F Walls with 3 Large Vaultable Drop-Out Windows (Front, Back & East Landing!)
+                // 3F Walls with 5 Large Vaultable Drop-Out Windows (2 Front, 2 Back, 1 East Landing!)
                 buildHouseWall('x', zFront, xSpanMin, xSpanMax, y3, [
-                    { center: cx, width: 4.8, type: 'window', sillH: 1.4, winH: 2.45 }
+                    { center: cx - 4.2, width: 4.4, type: 'window', sillH: 1.4, winH: 2.6 },
+                    { center: cx + 4.4, width: 4.4, type: 'window', sillH: 1.4, winH: 2.6 }
                 ]);
                 buildHouseWall('x', zBack, xSpanMin, xSpanMax, y3, [
-                    { center: cx, width: 4.8, type: 'window', sillH: 1.4, winH: 2.45 }
+                    { center: cx - 4.2, width: 4.4, type: 'window', sillH: 1.4, winH: 2.6 },
+                    { center: cx + 4.4, width: 4.4, type: 'window', sillH: 1.4, winH: 2.6 }
                 ]);
                 buildHouseWall('z', xEast, zSpanMin, zSpanMax, y3, [
-                    { center: cz + dir * 5.2, width: 3.4, type: 'window', sillH: 1.4, winH: 2.45 }
+                    { center: cz + dir * 6.8, width: 3.8, type: 'window', sillH: 1.4, winH: 2.6 }
                 ]);
                 buildHouseWall('z', xWest, zSpanMin, zSpanMax, y3, []);
 
-                const cover3F = new THREE.Mesh(new THREE.BoxGeometry(3.6, 1.3, 1.2), trimMat);
-                cover3F.position.set(cx + 0.4, y3 + 0.65, cz);
+                const cover3F = new THREE.Mesh(new THREE.BoxGeometry(4.0, 1.3, 1.25), trimMat);
+                cover3F.position.set(cx + 0.6, y3 + 0.65, cz);
                 worldGroup.add(cover3F); addColliderBox(cover3F, y3, y3 + 1.3, 'cover', '#64748b');
 
-                // 3F -> Roof Wide Indoor West Staircase
-                createClimbableRamp(cx - 6.75, cz + dir * 4.8, y3, cx - 6.75, cz - dir * 3.7, flH * 3, 3.3, stairMat, '#eab308');
+                // 3F -> Roof Wide Smooth Indoor West Staircase
+                createClimbableRamp(cx - 9.2, cz + dir * 6.5, y3, cx - 9.2, cz - dir * 5.1, flH * 3, 3.5, stairMat, '#eab308');
                 regFloors.push({ floor: 3, y: y3, anchors: [{ x: cx, z: cz }] });
             }
 
-            // ===================== ROOFTOP TERRACE (y = 10.4m for 2F, 15.6m for 3F) =====================
+            // ===================== ROOFTOP TERRACE (y = 14.8m for 2F, 22.2m for 3F) =====================
             const roofY = flH * numFloors;
             buildSlottedFloorSlab(roofY, numFloors >= 3, roofMat);
 
-            // Roof Edge Trim & Protective Tactical Parapet Walls on All 4 Sides (with shooting sightlines)
-            const paraH = 1.25;
+            const paraH = 1.3;
             [
                 { x: cx, z: cz + halfD - 0.35, bw: w - 1.2, bd: 0.65 },
                 { x: cx, z: cz - halfD + 0.35, bw: w - 1.2, bd: 0.65 },
@@ -17129,11 +17131,10 @@
                 addColliderBox(pm, roofY, roofY + paraH, 'cover', '#9a3412');
             });
 
-            // Rooftop HVAC Tactical Cover Unit (positioned safely on solid main roof deck!)
-            const hvacX = numFloors >= 3 ? cx + 4.4 : cx - 4.4;
-            const hvac = new THREE.Mesh(new THREE.BoxGeometry(2.6, 1.3, 2.0), trimMat);
-            hvac.position.set(hvacX, roofY + 0.65, cz - dir * 3.8);
-            worldGroup.add(hvac); addColliderBox(hvac, roofY, roofY + 1.3, 'cover', '#475569');
+            const hvacX = numFloors >= 3 ? cx + 5.6 : cx - 5.6;
+            const hvac = new THREE.Mesh(new THREE.BoxGeometry(2.8, 1.35, 2.2), trimMat);
+            hvac.position.set(hvacX, roofY + 0.675, cz - dir * 4.5);
+            worldGroup.add(hvac); addColliderBox(hvac, roofY, roofY + 1.35, 'cover', '#475569');
 
             regFloors.push({ floor: numFloors + 1, y: roofY, anchors: [{ x: cx, z: cz }] });
             registerBuildingStructure(numFloors >= 3 ? 'house_3f' : 'bungalow', cx, cz, regFloors);
@@ -17213,12 +17214,12 @@
                 [-42, 126],  [42, 126],  [-142, 266], [142, 266], [-48, 266], [48, 266]
             ].forEach(([tx, tz]) => { if (isAreaClear(tx, tz, 3.0)) createTreeAndBoulder(tx, tz); });
 
-            const getVR = (x, z, fb = 10.4) => villageRoofMap.get(`${x},${z}`) || fb;
-            addDirectPointZipline(-142, getVR(-142, 142, 15.6), 142, -30, getVR(-30, 142, 10.4), 142, '南城樓頂滑索', 0xf97316, '#f97316');
-            addDirectPointZipline(30, getVR(30, 142, 10.4), 142, 142, getVR(142, 142, 15.6), 142, '南城樓頂滑索', 0xf97316, '#f97316');
-            addDirectPointZipline(-126, getVR(-126, 178, 15.6), 178, -128, getVR(-128, 250, 10.4), 250, '村巷高空滑索', 0x38bdf8, '#38bdf8');
-            addDirectPointZipline(126, getVR(126, 178, 15.6), 178, 128, getVR(128, 250, 10.4), 250, '村巷高空滑索', 0x38bdf8, '#38bdf8');
-            addDirectPointZipline(-74, getVR(-74, 250, 15.6), 250, 74, getVR(74, 250, 15.6), 250, '三樓跨街滑索', 0x34d399, '#34d399');
+            const getVR = (x, z, fb = 14.8) => villageRoofMap.get(`${x},${z}`) || fb;
+            addDirectPointZipline(-142, getVR(-142, 142, 22.2), 142, -30, getVR(-30, 142, 14.8), 142, '南城樓頂滑索', 0xf97316, '#f97316');
+            addDirectPointZipline(30, getVR(30, 142, 14.8), 142, 142, getVR(142, 142, 22.2), 142, '南城樓頂滑索', 0xf97316, '#f97316');
+            addDirectPointZipline(-126, getVR(-126, 178, 22.2), 178, -128, getVR(-128, 250, 14.8), 250, '村巷高空滑索', 0x38bdf8, '#38bdf8');
+            addDirectPointZipline(126, getVR(126, 178, 22.2), 178, 128, getVR(128, 250, 14.8), 250, '村巷高空滑索', 0x38bdf8, '#38bdf8');
+            addDirectPointZipline(-74, getVR(-74, 250, 22.2), 250, 74, getVR(74, 250, 22.2), 250, '三樓跨街滑索', 0x34d399, '#34d399');
         }
 
         // --- ZONE 4 (WEST): NATURAL LANDSCAPE DISTRICT (SCENIC RIVER, LAKE, FOREST & ROCK COVERS!) ---
@@ -17434,8 +17435,8 @@
             // All endpoints seated on real Watchtower decks (y=5.65), Lake Island grass (y=0.85) & Cabin roofs (y=4.9) with wide separation!
             addDirectPointZipline(-196, 5.65, -112, lakeCx, 5.65, lakeCz - 2.0, '跨湖觀景滑索', 0x22d3ee, '#22d3ee');
             addDirectPointZipline(lakeCx, 0.85, lakeCz + 10.5, -196, 5.65, 112, '跨湖南岸滑索', 0x22d3ee, '#22d3ee');
-            addDirectPointZipline(-256, natureRoofMap.get('-256,-86') || 15.6, -86, -128, natureRoofMap.get('-128,-28') || 10.4, -28, '跨河林地滑索', 0x34d399, '#34d399');
-            addDirectPointZipline(-256, natureRoofMap.get('-256,86') || 15.6, 86, -128, natureRoofMap.get('-128,28') || 10.4, 28, '跨河林地滑索', 0x34d399, '#34d399');
+            addDirectPointZipline(-256, natureRoofMap.get('-256,-86') || 22.2, -86, -128, natureRoofMap.get('-128,-28') || 14.8, -28, '跨河林地滑索', 0x34d399, '#34d399');
+            addDirectPointZipline(-256, natureRoofMap.get('-256,86') || 22.2, 86, -128, natureRoofMap.get('-128,28') || 14.8, 28, '跨河林地滑索', 0x34d399, '#34d399');
         }
 
         // --- MAP 1 MASTER BUILDER: HIGH-DENSITY FIVE-ZONE TACTICAL CITY + HIGH-RISE SKYBRIDGES (600x600) ---
@@ -17618,10 +17619,11 @@
             const stairMat = new THREE.MeshStandardMaterial({ color: 0xfacc15, roughness: 0.5 });
 
             const numFloors = floorsCount >= 3 ? 3 : 2;
-            const flH = 5.2;
+            // High-Ceiling 7.4m/Floor (6.95m clear interior > 6.59m full jump peak!) + Wide Open CQB Hall!
+            const flH = 7.4;
             const wt = 0.75;
-            const doorW = 4.4;
-            const doorH = 3.95;
+            const doorW = 4.6;
+            const doorH = 4.0;
 
             function addWallWithOpening(wx, wz, yBase, length, isZAxis, isWindow) {
                 const segLen = Math.max(1.6, (length - doorW) * 0.5);
@@ -17638,7 +17640,7 @@
                 const lintelH = flH - doorH;
                 const lintel = new THREE.Mesh(
                     new THREE.BoxGeometry(isZAxis ? wt + 0.08 : doorW + 0.2, lintelH, isZAxis ? doorW + 0.2 : wt + 0.08),
-                    trimMat
+                    wallMat
                 );
                 lintel.position.set(wx, yBase + doorH + lintelH * 0.5, wz);
                 worldGroup.add(lintel);
@@ -17659,43 +17661,43 @@
                 }
             }
 
-            // 1F: 3 Interactive Street Doorways + 1 Breakable Vaultable Window -> Pure Flanking CQB!
+            // 1F: 3 Interactive Street Doorways + 1 Breakable Vaultable Window -> Wide Open Flanking Arena!
             addWallWithOpening(cx, cz + d * 0.5 - wt * 0.5, 0, w, false, false);
             addWallWithOpening(cx, cz - d * 0.5 + wt * 0.5, 0, w, false, false);
             addWallWithOpening(cx + w * 0.5 - wt * 0.5, cz, 0, d - wt * 2, true, false);
             addWallWithOpening(cx - w * 0.5 + wt * 0.5, cz, 0, d - wt * 2, true, true);
 
-            const awning = new THREE.Mesh(new THREE.BoxGeometry(w * 0.72, 0.35, 1.9), accentMat);
-            awning.position.set(cx, 4.25, cz + d * 0.5 + 0.85);
+            const awning = new THREE.Mesh(new THREE.BoxGeometry(w * 0.68, 0.35, 1.9), accentMat);
+            awning.position.set(cx, 4.45, cz + d * 0.5 + 0.85);
             worldGroup.add(awning);
 
-            // 1F Interior CQB Cover
-            const counter = new THREE.Mesh(new THREE.BoxGeometry(w * 0.34, 1.3, 1.2), trimMat);
-            counter.position.set(cx + 2.4, 0.65, cz + 1.4);
+            // Spacious 1F Interior: Only Two Low Waist-High Tactical Counters (Massive Open Room to Jump, Slide & Strafe!)
+            const counter = new THREE.Mesh(new THREE.BoxGeometry(4.0, 1.3, 1.25), trimMat);
+            counter.position.set(cx + 3.8, 0.65, cz + 2.6);
             worldGroup.add(counter);
             addColliderBox(counter, 0, 1.3, 'cover', '#64748b');
 
-            const innerWall = new THREE.Mesh(new THREE.BoxGeometry(0.65, flH - 0.45, d * 0.34), trimMat);
-            innerWall.position.set(cx + 0.4, (flH - 0.45) * 0.5, cz - 1.4);
-            worldGroup.add(innerWall);
-            addColliderBox(innerWall, 0, flH - 0.45, 'building', '#475569');
+            const counterB = new THREE.Mesh(new THREE.BoxGeometry(1.25, 1.3, 4.0), trimMat);
+            counterB.position.set(cx - 0.8, 0.65, cz - 3.2);
+            worldGroup.add(counterB);
+            addColliderBox(counterB, 0, 1.3, 'cover', '#64748b');
 
-            // 2F Floor Slab + Wide Indoor West Staircase (1F -> 2F, clear stairwell shaft!)
-            const slabW = w - 4.2;
+            // 2F Floor Slab + Wide Smooth Indoor West Staircase (1F -> 2F, clear stairwell shaft!)
+            const slabW = w - 4.8;
             const slab2F = new THREE.Mesh(new THREE.BoxGeometry(slabW, 0.45, d - 0.5), floorMat);
-            slab2F.position.set(cx + 2.1, flH - 0.225, cz);
+            slab2F.position.set(cx + 2.4, flH - 0.225, cz);
             worldGroup.add(slab2F);
             addColliderBox(slab2F, flH - 0.45, flH, 'platform', '#64748b');
 
-            createClimbableRamp(cx - w * 0.5 + 2.45, cz + d * 0.32, 0, cx - w * 0.5 + 2.45, cz - d * 0.24, flH, 3.1, stairMat, '#eab308');
-            const land2F = new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.45, 4.4), floorMat);
-            land2F.position.set(cx - w * 0.5 + 2.5, flH - 0.225, cz - d * 0.5 + 2.4);
+            createClimbableRamp(cx - w * 0.5 + 2.65, cz + d * 0.34, 0, cx - w * 0.5 + 2.65, cz - d * 0.22, flH, 3.3, stairMat, '#eab308');
+            const land2F = new THREE.Mesh(new THREE.BoxGeometry(5.0, 0.45, 5.2), floorMat);
+            land2F.position.set(cx - w * 0.5 + 2.7, flH - 0.225, cz - d * 0.5 + 2.7);
             worldGroup.add(land2F);
             addColliderBox(land2F, flH - 0.45, flH, 'platform', '#64748b');
 
             const regFloors = [
-                { floor: 1, y: 0, anchors: [{ x: cx + 1.5, z: cz + 2.0 }] },
-                { floor: 2, y: flH, anchors: [{ x: cx + 1.5, z: cz }] }
+                { floor: 1, y: 0, anchors: [{ x: cx + 2.0, z: cz + 2.5 }] },
+                { floor: 2, y: flH, anchors: [{ x: cx + 2.0, z: cz }] }
             ];
 
             // 2F Walls: 3 Breakable Vaultable Drop-Out Windows (North, South, West) + East Doorway to Balcony!
@@ -17704,26 +17706,26 @@
             addWallWithOpening(cx + w * 0.5 - wt * 0.5, cz, flH, d - wt * 2, true, false);
             addWallWithOpening(cx - w * 0.5 + wt * 0.5, cz, flH, d - wt * 2, true, true);
 
-            const cover2F = new THREE.Mesh(new THREE.BoxGeometry(3.6, 1.25, 1.15), trimMat);
-            cover2F.position.set(cx + 0.8, flH + 0.625, cz);
+            const cover2F = new THREE.Mesh(new THREE.BoxGeometry(4.0, 1.3, 1.2), trimMat);
+            cover2F.position.set(cx + 1.4, flH + 0.65, cz);
             worldGroup.add(cover2F);
-            addColliderBox(cover2F, flH, flH + 1.25, 'cover', '#64748b');
+            addColliderBox(cover2F, flH, flH + 1.3, 'cover', '#64748b');
 
-            // 2F Exterior East Balcony + Exterior 2F -> 3F/Roof Staircase
+            // 2F Exterior East Balcony + Smooth Exterior 2F -> 3F/Roof Staircase
             const y3 = flH * 2;
-            const extBalcony = new THREE.Mesh(new THREE.BoxGeometry(3.8, 0.42, 5.2), floorMat);
-            extBalcony.position.set(cx + w * 0.5 + 1.8, flH - 0.21, cz - 0.3);
+            const extBalcony = new THREE.Mesh(new THREE.BoxGeometry(3.8, 0.42, 5.6), floorMat);
+            extBalcony.position.set(cx + w * 0.5 + 1.8, flH - 0.21, cz - 0.4);
             worldGroup.add(extBalcony);
             addColliderBox(extBalcony, flH - 0.42, flH, 'platform', '#64748b');
 
-            createClimbableRamp(cx + w * 0.5 + 1.8, cz + 1.6, flH, cx + w * 0.5 + 1.8, cz + d * 0.5 + 0.6, y3, 3.1, stairMat, '#eab308');
-            const land3Ext = new THREE.Mesh(new THREE.BoxGeometry(4.2, 0.48, 4.2), floorMat);
-            land3Ext.position.set(cx + w * 0.5 + 1.4, y3 - 0.24, cz + d * 0.5 - 0.2);
+            createClimbableRamp(cx + w * 0.5 + 1.8, cz + 1.2, flH, cx + w * 0.5 + 1.8, cz + d * 0.5 + 0.6, y3, 3.2, stairMat, '#eab308');
+            const land3Ext = new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.48, 4.4), floorMat);
+            land3Ext.position.set(cx + w * 0.5 + 1.5, y3 - 0.24, cz + d * 0.5 - 0.2);
             worldGroup.add(land3Ext);
             addColliderBox(land3Ext, y3 - 0.48, y3, 'platform', '#64748b');
 
             if (numFloors >= 3) {
-                // Full Indoor 3F (y = 10.4 .. 15.6) with 3 Vaultable Drop-Out Windows + East Doorway + Indoor Stair to Roof!
+                // Full High-Ceiling Indoor 3F (y = 14.8 .. 22.2) with 3 Vaultable Drop-Out Windows + East Doorway + Indoor Stair to Roof!
                 const slab3F = new THREE.Mesh(new THREE.BoxGeometry(w - 0.2, 0.48, d - 0.2), floorMat);
                 slab3F.position.set(cx, y3 - 0.24, cz);
                 worldGroup.add(slab3F);
@@ -17740,22 +17742,22 @@
                 addWallWithOpening(cx + w * 0.5 - wt * 0.5, cz, y3, d - wt * 2, true, false);
                 addWallWithOpening(cx - w * 0.5 + wt * 0.5, cz, y3, d - wt * 2, true, true);
 
-                const cover3F = new THREE.Mesh(new THREE.BoxGeometry(3.4, 1.25, 1.15), trimMat);
-                cover3F.position.set(cx + 1.2, y3 + 0.625, cz);
+                const cover3F = new THREE.Mesh(new THREE.BoxGeometry(3.8, 1.3, 1.2), trimMat);
+                cover3F.position.set(cx + 1.6, y3 + 0.65, cz);
                 worldGroup.add(cover3F);
-                addColliderBox(cover3F, y3, y3 + 1.25, 'cover', '#64748b');
+                addColliderBox(cover3F, y3, y3 + 1.3, 'cover', '#64748b');
 
-                // Indoor West Staircase 3F -> Roof (y = 10.4 -> 15.6)
+                // Indoor West Staircase 3F -> Roof (y = 14.8 -> 22.2)
                 const roofY = flH * 3;
-                createClimbableRamp(cx - w * 0.5 + 2.45, cz + d * 0.32, y3, cx - w * 0.5 + 2.45, cz - d * 0.24, roofY, 3.1, stairMat, '#eab308');
+                createClimbableRamp(cx - w * 0.5 + 2.65, cz + d * 0.34, y3, cx - w * 0.5 + 2.65, cz - d * 0.22, roofY, 3.3, stairMat, '#eab308');
 
-                const roofMain = new THREE.Mesh(new THREE.BoxGeometry(w - 4.2, 0.5, d + 0.4), floorMat);
-                roofMain.position.set(cx + 2.1, roofY - 0.25, cz);
+                const roofMain = new THREE.Mesh(new THREE.BoxGeometry(w - 4.8, 0.5, d + 0.4), floorMat);
+                roofMain.position.set(cx + 2.4, roofY - 0.25, cz);
                 worldGroup.add(roofMain);
                 addColliderBox(roofMain, roofY - 0.5, roofY, 'platform', '#64748b');
 
-                const roofLandW = new THREE.Mesh(new THREE.BoxGeometry(4.6, 0.5, 4.6), floorMat);
-                roofLandW.position.set(cx - w * 0.5 + 2.5, roofY - 0.25, cz - d * 0.5 + 2.3);
+                const roofLandW = new THREE.Mesh(new THREE.BoxGeometry(5.0, 0.5, 5.2), floorMat);
+                roofLandW.position.set(cx - w * 0.5 + 2.7, roofY - 0.25, cz - d * 0.5 + 2.7);
                 worldGroup.add(roofLandW);
                 addColliderBox(roofLandW, roofY - 0.5, roofY, 'platform', '#64748b');
 
@@ -17825,33 +17827,33 @@
                 worldGroup.add(sEW, sNS);
             });
 
-            // 16 Spacious Tall 2F & 3F Enterable Alley Houses + 4 Outer Corner 3-Story Tactical Strongholds!
+            // 16 Extra-Large High-Ceiling 2F & 3F Enterable Alley Houses + 4 Outer Corner 3-Story Tactical Strongholds!
             const alleyRoofMap = new Map();
             [
                 [-28, -28, 3], [28, -28, 2], [-28, 28, 2], [28, 28, 3]
             ].forEach(([x, z, fls], idx) => {
-                const info = createEnterableAlleyHouse(x, z, 21, 19, fls, idx);
+                const info = createEnterableAlleyHouse(x, z, 25, 23, fls, idx);
                 alleyRoofMap.set(`${x},${z}`, info.roofY);
             });
             [
                 [-82, -28, 3], [82, -28, 2], [-82, 28, 2], [82, 28, 3],
                 [-28, -82, 2], [28, -82, 3], [-28, 82, 3], [28, 82, 2]
             ].forEach(([x, z, fls], idx) => {
-                const info = createEnterableAlleyHouse(x, z, 20, 19, fls, idx + 1);
+                const info = createEnterableAlleyHouse(x, z, 24, 22, fls, idx + 1);
                 alleyRoofMap.set(`${x},${z}`, info.roofY);
             });
             [[-84, -84], [84, -84], [-84, 84], [84, 84]].forEach(([x, z]) => createThreeStoryTacticalBuilding(x, z));
 
-            // 8 Elevated Alley Skybridges aligned cleanly to 2F (5.2m) & 3F/Roof (10.4m) across the streets!
+            // 8 Elevated Alley Skybridges aligned seamlessly to 2F (7.4m) & 3F/Roof (14.8m) across the streets!
             const alleySkybridges = [
-                { x: 0,   z: -28, y: 5.2,  w: 18, d: 4.0 },
-                { x: 0,   z: 28,  y: 5.2,  w: 18, d: 4.0 },
-                { x: -28, z: 0,   y: 5.2,  w: 4.0, d: 18 },
-                { x: 28,  z: 0,   y: 5.2,  w: 4.0, d: 18 },
-                { x: -55, z: -28, y: 10.4, w: 18, d: 4.0 },
-                { x: 55,  z: 28,  y: 10.4, w: 18, d: 4.0 },
-                { x: -28, z: 55,  y: 10.4, w: 4.0, d: 18 },
-                { x: 28,  z: -55, y: 10.4, w: 4.0, d: 18 }
+                { x: 0,   z: -28, y: 7.4,  w: 31, d: 4.4 },
+                { x: 0,   z: 28,  y: 7.4,  w: 31, d: 4.4 },
+                { x: -28, z: 0,   y: 7.4,  w: 4.4, d: 33 },
+                { x: 28,  z: 0,   y: 7.4,  w: 4.4, d: 33 },
+                { x: -55, z: -28, y: 14.8, w: 30, d: 4.4 },
+                { x: 55,  z: 28,  y: 14.8, w: 30, d: 4.4 },
+                { x: -28, z: 55,  y: 14.8, w: 4.4, d: 32 },
+                { x: 28,  z: -55, y: 14.8, w: 4.4, d: 32 }
             ];
             alleySkybridges.forEach(sb => {
                 const deck = new THREE.Mesh(new THREE.BoxGeometry(sb.w, 0.45, sb.d), bridgeMat);
@@ -17901,14 +17903,14 @@
                 addColliderBox(bar, 0, 1.45, 'cover', '#94a3b8');
             }
 
-            // Separated rooftop zipline endpoints synced to each house's exact 2F (10.4m) or 3F (15.6m) roof height!
-            const getAR = (x, z, fb = 10.4) => alleyRoofMap.get(`${x},${z}`) || fb;
-            addDirectPointZipline(-22, getAR(-28, -28, 15.6), -32, 22, getAR(28, -28, 10.4), -32, '北巷屋頂滑索', 0x38bdf8, '#38bdf8');
-            addDirectPointZipline(33, getAR(28, -28, 10.4), -22, 33, getAR(28, 28, 15.6), 22, '東巷屋頂滑索', 0x38bdf8, '#38bdf8');
-            addDirectPointZipline(22, getAR(28, 28, 15.6), 32, -22, getAR(-28, 28, 10.4), 32, '南巷屋頂滑索', 0x38bdf8, '#38bdf8');
-            addDirectPointZipline(-33, getAR(-28, 28, 10.4), 22, -33, getAR(-28, -28, 15.6), -22, '西巷屋頂滑索', 0x38bdf8, '#38bdf8');
-            addDirectPointZipline(-80, getAR(-82, -28, 15.6), -28, -28, getAR(-28, -82, 10.4), -82, '外環屋頂滑索', 0xfacc15, '#facc15');
-            addDirectPointZipline(84, getAR(82, 28, 15.6), 28, 28, getAR(28, 82, 10.4), 82, '外環屋頂滑索', 0xfacc15, '#facc15');
+            // Separated rooftop zipline endpoints synced to each house's exact 2F (14.8m) or 3F (22.2m) roof height!
+            const getAR = (x, z, fb = 14.8) => alleyRoofMap.get(`${x},${z}`) || fb;
+            addDirectPointZipline(-22, getAR(-28, -28, 22.2), -32, 22, getAR(28, -28, 14.8), -32, '北巷屋頂滑索', 0x38bdf8, '#38bdf8');
+            addDirectPointZipline(33, getAR(28, -28, 14.8), -22, 33, getAR(28, 28, 22.2), 22, '東巷屋頂滑索', 0x38bdf8, '#38bdf8');
+            addDirectPointZipline(22, getAR(28, 28, 22.2), 32, -22, getAR(-28, 28, 14.8), 32, '南巷屋頂滑索', 0x38bdf8, '#38bdf8');
+            addDirectPointZipline(-33, getAR(-28, 28, 14.8), 22, -33, getAR(-28, -28, 22.2), -22, '西巷屋頂滑索', 0x38bdf8, '#38bdf8');
+            addDirectPointZipline(-80, getAR(-82, -28, 22.2), -28, -28, getAR(-28, -82, 14.8), -82, '外環屋頂滑索', 0xfacc15, '#facc15');
+            addDirectPointZipline(84, getAR(82, 28, 22.2), 28, 28, getAR(28, 82, 14.8), 82, '外環屋頂滑索', 0xfacc15, '#facc15');
 
             populateCQBAlleyVegetation();
             populateMapTacticalInteractives(false);
@@ -18012,7 +18014,7 @@
             const turqMat = new THREE.MeshStandardMaterial({ color: 0x0f766e, roughness: 0.45, metalness: 0.25 });
             const stairMat = new THREE.MeshStandardMaterial({ color: 0xf59e0b, roughness: 0.55 });
 
-            const w = 19.0, d = 17.0, flH = 5.2, wt = 0.85;
+            const w = 23.5, d = 21.0, flH = 7.4, wt = 0.85;
             const halfW = w * 0.5, halfD = d * 0.5;
             const dir = flip ? -1 : 1;
 
@@ -18089,38 +18091,44 @@
             worldGroup.add(altar);
             addColliderBox(altar, 0, 1.35, 'cover', '#92400e');
 
-            // 1F -> 2F Interior West Stone Ramp
-            createClimbableRamp(cx - 6.8, cz + dir * 4.8, 0, cx - 6.8, cz - dir * 3.8, flH, 3.3, stairMat, '#eab308');
+            // 1F -> 2F Smooth Interior West Stone Ramp (11.6m run for 7.4m height!)
+            createClimbableRamp(cx - 9.0, cz + dir * 6.5, 0, cx - 9.0, cz - dir * 5.1, flH, 3.4, stairMat, '#eab308');
 
-            // 2F Floor Slab (Slotted on West for 1F->2F Stairwell)
+            // 2F Floor Slab (Wide Open Hall + Tucked West Stairwell)
             const y2 = flH;
-            const slab2Main = new THREE.Mesh(new THREE.BoxGeometry(13.8, 0.45, d - 0.4), sandMat);
-            slab2Main.position.set(cx + 2.2, y2 - 0.225, cz);
+            const slab2Main = new THREE.Mesh(new THREE.BoxGeometry(w - 5.2, 0.45, d - 0.4), sandMat);
+            slab2Main.position.set(cx + 2.4, y2 - 0.225, cz);
             worldGroup.add(slab2Main);
             addColliderBox(slab2Main, y2 - 0.45, y2, 'platform', '#b45309');
 
-            const land2NW = new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.45, 4.4), sandMat);
-            land2NW.position.set(cx - 6.8, y2 - 0.225, cz - dir * (halfD - 2.4));
+            const land2NW = new THREE.Mesh(new THREE.BoxGeometry(4.8, 0.45, 5.4), sandMat);
+            land2NW.position.set(cx - 9.0, y2 - 0.225, cz - dir * (halfD - 2.9));
             worldGroup.add(land2NW);
             addColliderBox(land2NW, y2 - 0.45, y2, 'platform', '#b45309');
 
-            // 2F Gallery Walls with 3 Drop-Out Vaultable Windows
-            buildTempleWall('x', zF, cx - halfW, cx + halfW, y2, [{ center: cx, width: 4.8, type: 'window' }]);
-            buildTempleWall('x', zB, cx - halfW, cx + halfW, y2, [{ center: cx, width: 4.8, type: 'window' }]);
-            buildTempleWall('z', xW, cz - halfD + wt, cz + halfD - wt, y2, [{ center: cz - dir * 5.0, width: 3.4, type: 'window' }]);
+            // 2F Gallery Walls with 5 Large Drop-Out Vaultable Windows
+            buildTempleWall('x', zF, cx - halfW, cx + halfW, y2, [
+                { center: cx - 4.0, width: 4.4, type: 'window' },
+                { center: cx + 4.2, width: 4.4, type: 'window' }
+            ]);
+            buildTempleWall('x', zB, cx - halfW, cx + halfW, y2, [
+                { center: cx - 4.0, width: 4.4, type: 'window' },
+                { center: cx + 4.2, width: 4.4, type: 'window' }
+            ]);
+            buildTempleWall('z', xW, cz - halfD + wt, cz + halfD - wt, y2, [{ center: cz - dir * 6.6, width: 3.8, type: 'window' }]);
             buildTempleWall('z', xE, cz - halfD + wt, cz + halfD - wt, y2, []);
 
-            // 2F -> Roof Interior East Stone Ramp
+            // 2F -> Roof Smooth Interior East Stone Ramp
             const roofY = flH * 2;
-            createClimbableRamp(cx + 6.8, cz - dir * 4.8, y2, cx + 6.8, cz + dir * 3.8, roofY, 3.3, stairMat, '#eab308');
+            createClimbableRamp(cx + 9.0, cz - dir * 6.5, y2, cx + 9.0, cz + dir * 5.1, roofY, 3.4, stairMat, '#eab308');
 
-            const roofMain = new THREE.Mesh(new THREE.BoxGeometry(13.8, 0.48, d + 0.4), darkSandMat);
-            roofMain.position.set(cx - 2.2, roofY - 0.24, cz);
+            const roofMain = new THREE.Mesh(new THREE.BoxGeometry(w - 5.2, 0.48, d + 0.4), darkSandMat);
+            roofMain.position.set(cx - 2.4, roofY - 0.24, cz);
             worldGroup.add(roofMain);
             addColliderBox(roofMain, roofY - 0.48, roofY, 'platform', '#92400e');
 
-            const roofLandSE = new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.48, 4.4), darkSandMat);
-            roofLandSE.position.set(cx + 6.8, roofY - 0.24, cz + dir * (halfD - 2.4));
+            const roofLandSE = new THREE.Mesh(new THREE.BoxGeometry(4.8, 0.48, 5.4), darkSandMat);
+            roofLandSE.position.set(cx + 9.0, roofY - 0.24, cz + dir * (halfD - 2.9));
             worldGroup.add(roofLandSE);
             addColliderBox(roofLandSE, roofY - 0.48, roofY, 'platform', '#92400e');
 
@@ -18242,10 +18250,10 @@
             }
 
             // 6. Temple-to-Bastion Canyon Zipline Network
-            addDirectPointZipline(-46, 10.4, -46, 46, 10.4, -46, '北綠洲神殿滑索', 0xf59e0b, '#f59e0b');
-            addDirectPointZipline(46, 10.4, 46, -46, 10.4, 46, '南綠洲神殿滑索', 0xf59e0b, '#f59e0b');
-            addDirectPointZipline(-46, 10.4, 46, -46, 10.4, -46, '西峽谷神殿滑索', 0x22d3ee, '#22d3ee');
-            addDirectPointZipline(46, 10.4, -46, 46, 10.4, 46, '東峽谷神殿滑索', 0x22d3ee, '#22d3ee');
+            addDirectPointZipline(-46, 14.8, -46, 46, 14.8, -46, '北綠洲神殿滑索', 0xf59e0b, '#f59e0b');
+            addDirectPointZipline(46, 14.8, 46, -46, 14.8, 46, '南綠洲神殿滑索', 0xf59e0b, '#f59e0b');
+            addDirectPointZipline(-46, 14.8, 46, -46, 14.8, -46, '西峽谷神殿滑索', 0x22d3ee, '#22d3ee');
+            addDirectPointZipline(46, 14.8, -46, 46, 14.8, 46, '東峽谷神殿滑索', 0x22d3ee, '#22d3ee');
 
             populateMapTacticalInteractives(false);
             buildAutoZiplineNetwork();
@@ -18407,8 +18415,8 @@
 
             // Crane-to-Crane & Pier-to-Pier Harbor Ziplines
             addDirectPointZipline(-8, 14.0, -90, -8, 14.0, 90, '跨港吊車快索', 0xfacc15, '#facc15');
-            addDirectPointZipline(-76, harborRoofMap.get('-76,-76') || 15.6, -76, 76, harborRoofMap.get('76,-76') || 15.6, -76, '北船塢天際索', 0x38bdf8, '#38bdf8');
-            addDirectPointZipline(-76, harborRoofMap.get('-76,76') || 10.4, 76, 76, harborRoofMap.get('76,76') || 10.4, 76, '南船塢天際索', 0x38bdf8, '#38bdf8');
+            addDirectPointZipline(-76, harborRoofMap.get('-76,-76') || 22.2, -76, 76, harborRoofMap.get('76,-76') || 22.2, -76, '北船塢天際索', 0x38bdf8, '#38bdf8');
+            addDirectPointZipline(-76, harborRoofMap.get('-76,76') || 14.8, 76, 76, harborRoofMap.get('76,76') || 14.8, 76, '南船塢天際索', 0x38bdf8, '#38bdf8');
 
             populateMapTacticalInteractives(false);
             buildAutoZiplineNetwork();
@@ -18547,10 +18555,10 @@
             }
 
             // 5. Diamond Citadel-to-Citadel Glacier Zipline Ring
-            addDirectPointZipline(0, arcticRoofMap.get('0,-64') || 15.6, -64, 64, arcticRoofMap.get('64,0') || 10.4, 0, '東北冰壁滑索', 0x22d3ee, '#22d3ee');
-            addDirectPointZipline(64, arcticRoofMap.get('64,0') || 10.4, 0, 0, arcticRoofMap.get('0,64') || 15.6, 64, '東南冰壁滑索', 0x22d3ee, '#22d3ee');
-            addDirectPointZipline(0, arcticRoofMap.get('0,64') || 15.6, 64, -64, arcticRoofMap.get('-64,0') || 10.4, 0, '西南冰壁滑索', 0x38bdf8, '#38bdf8');
-            addDirectPointZipline(-64, arcticRoofMap.get('-64,0') || 10.4, 0, 0, arcticRoofMap.get('0,-64') || 15.6, -64, '西北冰壁滑索', 0x38bdf8, '#38bdf8');
+            addDirectPointZipline(0, arcticRoofMap.get('0,-64') || 22.2, -64, 64, arcticRoofMap.get('64,0') || 14.8, 0, '東北冰壁滑索', 0x22d3ee, '#22d3ee');
+            addDirectPointZipline(64, arcticRoofMap.get('64,0') || 14.8, 0, 0, arcticRoofMap.get('0,64') || 22.2, 64, '東南冰壁滑索', 0x22d3ee, '#22d3ee');
+            addDirectPointZipline(0, arcticRoofMap.get('0,64') || 22.2, 64, -64, arcticRoofMap.get('-64,0') || 14.8, 0, '西南冰壁滑索', 0x38bdf8, '#38bdf8');
+            addDirectPointZipline(-64, arcticRoofMap.get('-64,0') || 14.8, 0, 0, arcticRoofMap.get('0,-64') || 22.2, -64, '西北冰壁滑索', 0x38bdf8, '#38bdf8');
 
             populateMapTacticalInteractives(false);
             buildAutoZiplineNetwork();
@@ -23419,6 +23427,7 @@
             sfx.playPickup();
             state.pendingMatchGems = (state.pendingMatchGems || 0) + 12;
             recordMissionProgress('airdropDrone', 1);
+            recordMissionProgress('airdropsCollected', 1);
             const roll = Math.random();
             if (roll < 0.14) {
                 // Ultra-Rare Weapon: Gatling Minigun (Cap 600 rounds)
@@ -29657,6 +29666,31 @@
         const missionsModal = document.getElementById('missions-modal');
         let missionStatusTimer = null;
 
+        function ensureCareerStatsObj() {
+            if (!state.careerStats) {
+                state.careerStats = { kills: 0, headshots: 0, expressRides: 0, extractedCores: 0, bossKills: 0, eliteKills: 0, airdropDrone: 0, airdropsCollected: 0, loginDays: 0, totalDamage: 0, maxHeadshotStreak: 0, activeSkillCasts: 0 };
+            }
+            ['kills', 'headshots', 'expressRides', 'extractedCores', 'bossKills', 'eliteKills', 'airdropDrone', 'airdropsCollected', 'loginDays', 'totalDamage', 'maxHeadshotStreak', 'activeSkillCasts'].forEach(k => {
+                if (typeof state.careerStats[k] !== 'number') state.careerStats[k] = 0;
+            });
+        }
+
+        function recordDailyLoginIfNeeded(shouldSave = true) {
+            ensureCareerStatsObj();
+            const today = getTodayDateKey();
+            // Preserve credit for players who already checked in previously
+            if ((state.checkInStreak || 0) > (state.careerStats.loginDays || 0)) {
+                state.careerStats.loginDays = state.checkInStreak;
+            }
+            if (state.loginLastDate !== today) {
+                state.loginLastDate = today;
+                state.careerStats.loginDays = (state.careerStats.loginDays || 0) + 1;
+                if (shouldSave && typeof saveBountyProgress === 'function') {
+                    saveBountyProgress();
+                }
+            }
+        }
+
         function ensureDailyReset() {
             const today = getTodayDateKey();
             if (state.dailyDate !== today) {
@@ -29664,15 +29698,6 @@
                 state.dailyProgress = { kills: 0, headshots: 0, eliteKills: 0, airdropDrone: 0, expressRides: 0 };
                 state.dailyClaimed = [];
             }
-        }
-
-        function ensureCareerStatsObj() {
-            if (!state.careerStats) {
-                state.careerStats = { kills: 0, headshots: 0, expressRides: 0, extractedCores: 0, bossKills: 0, eliteKills: 0, airdropDrone: 0, totalDamage: 0, maxHeadshotStreak: 0, activeSkillCasts: 0 };
-            }
-            ['kills', 'headshots', 'expressRides', 'extractedCores', 'bossKills', 'eliteKills', 'airdropDrone', 'totalDamage', 'maxHeadshotStreak', 'activeSkillCasts'].forEach(k => {
-                if (typeof state.careerStats[k] !== 'number') state.careerStats[k] = 0;
-            });
         }
 
         function recordMissionProgress(statKey, delta = 1) {
@@ -29694,6 +29719,7 @@
         function getCareerStatValue(statKey) {
             if (statKey === 'wins') return state.totalWins || 0;
             if (statKey === 'playerLevel') return state.playerLevel || 0;
+            if (statKey === 'loginDays') return Math.max((state.careerStats && state.careerStats.loginDays) || 0, state.checkInStreak || 0);
             return (state.careerStats && state.careerStats[statKey]) || 0;
         }
 
@@ -29882,6 +29908,7 @@
                     gems: state.gems,
                     checkInLastDate: state.checkInLastDate,
                     checkInStreak: state.checkInStreak,
+                    loginLastDate: state.loginLastDate,
                     dailyDate: state.dailyDate,
                     dailyProgress: state.dailyProgress,
                     dailyClaimed: state.dailyClaimed,
@@ -29922,7 +29949,7 @@
                     <div class="flex flex-wrap justify-between items-center gap-2 px-4 py-3 rounded-2xl bg-gradient-to-r from-emerald-500/15 via-teal-950/60 to-slate-950 border border-emerald-400/35">
                         <div>
                             <div class="text-sm font-black text-white">📅 每日戰備簽到補給（7 日循環共送 725 💎）</div>
-                            <div class="text-[11px] text-slate-300 mt-0.5">累計簽到天數：<span class="mono-num font-black text-emerald-300">${state.checkInStreak || 0} 天</span>｜${checkedToday ? '今日簽到獎勵已入帳，明日記得回來繼續領取！' : `今日可立即領取第 ${nextIdx + 1} 天獎勵 +${DAILY_CHECKIN_REWARDS[nextIdx]} 💎！`}</div>
+                            <div class="text-[11px] text-slate-300 mt-0.5">累積登入：<span class="mono-num font-black text-cyan-300">${getCareerStatValue('loginDays')} 天</span>｜累計簽到：<span class="mono-num font-black text-emerald-300">${state.checkInStreak || 0} 天</span>｜${checkedToday ? '今日簽到獎勵已入帳，明日記得回來繼續領取！' : `今日可立即領取第 ${nextIdx + 1} 天獎勵 +${DAILY_CHECKIN_REWARDS[nextIdx]} 💎！`}</div>
                         </div>
                         <button id="btn-claim-checkin-now" type="button" class="px-5 py-2.5 rounded-xl font-black text-xs transition-all cursor-pointer ${checkedToday ? 'bg-slate-800 border border-slate-700 text-slate-400 cursor-default' : 'bg-gradient-to-r from-emerald-400 to-cyan-400 hover:brightness-110 text-slate-950 shadow-lg'}">
                             ${checkedToday ? '✓ 今日已完成簽到' : `🎁 立即簽到 (+${DAILY_CHECKIN_REWARDS[nextIdx]} 💎)`}
@@ -32314,6 +32341,7 @@
                 ownedSkills: state.ownedSkills,
                 checkInLastDate: state.checkInLastDate,
                 checkInStreak: state.checkInStreak,
+                loginLastDate: state.loginLastDate,
                 dailyDate: state.dailyDate,
                 dailyProgress: state.dailyProgress,
                 dailyClaimed: state.dailyClaimed,
@@ -32385,6 +32413,7 @@
             }
             if (typeof data.checkInLastDate === 'string') state.checkInLastDate = data.checkInLastDate;
             if (typeof data.checkInStreak === 'number') state.checkInStreak = Math.max(0, Math.floor(data.checkInStreak));
+            if (typeof data.loginLastDate === 'string') state.loginLastDate = data.loginLastDate;
             if (typeof data.dailyDate === 'string') state.dailyDate = data.dailyDate;
             if (data.dailyProgress && typeof data.dailyProgress === 'object') Object.assign(state.dailyProgress, data.dailyProgress);
             if (Array.isArray(data.dailyClaimed)) state.dailyClaimed = Array.from(new Set(data.dailyClaimed));
@@ -32396,6 +32425,7 @@
             if (Array.isArray(data.claimedAchievements)) state.claimedAchievements = Array.from(new Set(data.claimedAchievements));
             if (typeof data.equippedTitle === 'string') state.equippedTitle = data.equippedTitle;
             if (typeof ensureDailyReset === 'function') ensureDailyReset();
+            if (typeof recordDailyLoginIfNeeded === 'function') recordDailyLoginIfNeeded(false);
             ensureWeaponAttachmentState();
             if (data.weaponAttachmentsUnlocked && typeof data.weaponAttachmentsUnlocked === 'object') {
                 for (let i = 0; i < WEAPONS.length; i++) {
@@ -32511,6 +32541,7 @@
                 }
             } catch (e) {}
             ensureDailyReset();
+            recordDailyLoginIfNeeded(true);
             syncLevelMilestoneRewards();
             buildCharacterAvatarModel(state.selectedCharacter || 'vanguard');
             if (state.equippedOutfit && state.equippedOutfit !== 'default_ranger') {
